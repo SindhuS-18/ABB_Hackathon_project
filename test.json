@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-08-01T11:00:00Z",
+    "machine_id": 1,
+    "sensor_type": "temperature_celsius",
+    "sensor_value": 72.5
+  },
+  {
+    "timestamp": "2025-08-01T11:00:00Z",
+    "machine_id": 2,
+    "sensor_type": "rpm",
+    "sensor_value": 3000
+  },
+  {
+    "timestamp": "2025-08-01T11:00:00Z",
+    "machine_id": 3,
+    "sensor_type": "air_pressure_bar",
+    "sensor_value": 6.2
+  }
+]

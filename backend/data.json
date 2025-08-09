@@ -1,0 +1,24 @@
+[
+  {
+    "asset_id": 1,
+    "timestamp": "2025-08-01 14:00:00",
+    "temperature_celsius": 62.72,
+    "current_amperes": 1.39,
+    "vibration_level": null,
+    "rpm": null,
+    "air_pressure_bar": null,
+    "health_status": null,
+    "last_updated": null
+  },
+  {
+    "asset_id": 2,
+    "timestamp": "2025-08-01 14:00:00",
+    "temperature_celsius": 79.87,
+    "current_amperes": 4.94,
+    "vibration_level": 0.54,
+    "rpm": 3179,
+    "air_pressure_bar": 7.93,
+    "health_status": null,
+    "last_updated": null
+  }
+]
